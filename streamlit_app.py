@@ -1,3 +1,3 @@
 import streamlit as st
 
-st.write("fixture v1")
+st.write("fixture v2")
